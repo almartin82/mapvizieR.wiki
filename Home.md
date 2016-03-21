@@ -1,6 +1,6 @@
 # Tips and Tricks
 
-## Supposing I want to switch between norms (say 2011 vs 2015) when generating a `mapvizieR` object: how does one go about and do that?
+## Supposing I want to switch between norms (say 2011 vs 2015) when generating a `mapvizieR` object: how does one go about doing that?
 
 Good question!  It's not obviously straightforward now, but it isn't hard either. As it happens, we have a function that preps the norms tables (`norms_students_wide_to_long`), so it isn't as simple as passing in a parameter or the right table to the `mapvizieR()` function right now.  Still, it isn't hard to do: 
 
