@@ -8,12 +8,17 @@ Good question!  It's not obviously straightforward now, but it isn't hard either
                      cdf = assessment_results, 
                      roster = students_by_school, 
                      include_unsanctioned_windows = TRUE, # TRUE if you want them
-                     norm_df_long = mapvizieR:::norms_students_wide_to_long(student_growth_norms_2011))
+                     norm_df_long = 
+                         mapvizieR:::norms_students_wide_to_long(student_growth_norms_2011)
+                  )
+
     map_viz_15 <- mapvizieR(
                      cdf = assessment_results, 
                      roster = students_by_school, 
                      include_unsanctioned_windows = TRUE, # TRUE if you want them
-                     norm_df_long = mapvizieR:::norms_students_wide_to_long(student_growth_norms_2015))
+                     norm_df_long = 
+                         mapvizieR:::norms_students_wide_to_long(student_growth_norms_2015)
+                  )
 
 
 So essentially you pass you norms table into the `norms_students_wide_to_long()` function.  Notice the use of the three colons, `:::`.  You have to do that because `norms_students_wide_to_long()` is not an exported object from the mapvizieR package. 
